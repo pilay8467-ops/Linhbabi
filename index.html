@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Thiệp Noel 🎄</title>
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#efe6ff;
+  font-family:sans-serif;
+}
+
+/* Mặt ngoài */
+#front{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+/* Nội dung trong (ẨN LÚC ĐẦU) */
+#inside{
+  display:none;
+  text-align:center;
+  color:#6a4bc3;
+}
+
+button{
+  margin-top:15px;
+  padding:10px 25px;
+  border:none;
+  border-radius:20px;
+  background:#b388ff;
+  color:white;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Mặt ngoài -->
+<div id="front">
+  <h2>💜 Linh eo dấu 💜</h2>
+  <p>Hãy mở thiệp nhe cục dàng 🎁</p>
+  <button onclick="openCard()">Mở thiệp</button>
+</div>
+
+<!-- Nội dung bên trong -->
+<div id="inside">
+  <h1>🎄 Merry Christmas 🎄</h1>
+  <p>
+    Chúc <b>Yến Linh</b> noel vui vẻ ❄️<br>
+    tuy không tặng được gì<br>
+    nhưng tôi muốn cậu luôn<br>
+    gặp những điều may mắn nhất ❤️👶🏻
+  </p>
+</div>
+
+<script>
+function openCard(){
+  document.getElementById("front").style.display="none";
+  document.getElementById("inside").style.display="block";
+}
+</script>
+
+</body>
+</html>
